@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-filer
-  version: "3.6.0"
+  version: "3.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-filer/django_filer-${{ version }}.tar.gz
-  sha256: 455ad0abfc16772e547f67f2c97e9efd2257e2686fd8526cefd499b862527304
+  sha256: c834bc1d0515f45b8e62db3e83216424b959167b966003024000f3dd8930307a
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -28,13 +28,8 @@ requirements:
     - django >=3.2
     - django_polymorphic <5.0
     - typing-extensions
-    - py-svg-hush
+    - py-svg-hush >=0.2
     - easy-thumbnails
-    # https://github.com/django-cms/django-filer/blob/master/setup.py#L10C1-L10C28
-    # pip requirement is easy-thumbnails[svg] requiring svglib and reportlab
-    # https://github.com/SmileyChris/easy-thumbnails/blob/master/setup.py#L39
-    - svglib >=1.5.1,<1.6.dev0
-
 tests:
   - python:
       imports:
