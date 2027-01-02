@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-filer
-  version: "3.7.0"
+  version: "3.7.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-filer/django_filer-${{ version }}.tar.gz
-  sha256: c834bc1d0515f45b8e62db3e83216424b959167b966003024000f3dd8930307a
+  sha256: 3da8a9e6987daf41dc40a22530d02122a082a2ba09c7ad818dab66fd3020d66c
 
 build:
   number: 0
